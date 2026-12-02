@@ -21,7 +21,7 @@ Bai Sun is an incoming Ph.D. student at <a href="https://www.westlake.edu.cn/">W
 
 <h3> Selected Publications </h3>
 
-<table>
+<table width="100%">
 <tr>
 <td width="55%" valign="middle">
 
@@ -37,7 +37,7 @@ Bai Sun is an incoming Ph.D. student at <a href="https://www.westlake.edu.cn/">W
 </tr>
 </table>
 
-<table>
+<table width="100%">
 <tr>
 <td width="55%" valign="middle">
 
@@ -53,7 +53,7 @@ Bai Sun is an incoming Ph.D. student at <a href="https://www.westlake.edu.cn/">W
 </tr>
 </table>
 
-<table>
+<table width="100%">
 <tr>
 <td width="55%" valign="middle">
 
