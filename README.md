@@ -30,7 +30,7 @@ Bai Sun is an incoming Ph.D. student at <a href="https://www.westlake.edu.cn/">W
 > **Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology**<br>
 > [**Bai Sun**](https://siyiq.github.io/), Jingkun Yu, [Haoyang Li](https://scholar.google.com/citations?hl=en&user=KqT-u6wAAAAJ)<br>
 > [_**AAAI 2027**_](https://openreview.net/forum?id=CwiMvz226D)<br>
-> [![Paper](https://img.shields.io/badge/Paper-OpenReview-b31b1b?style=flat-square&logo=readthedocs&logoColor=white)](https://openreview.net/pdf?id=CwiMvz226D) [![AAAI](https://img.shields.io/badge/AAAI-2027-1f6feb?style=flat-square)](https://openreview.net/forum?id=CwiMvz226D)<br>
+> [![Paper](https://img.shields.io/badge/Paper-OpenReview-b31b1b?style=flat-square&logo=readthedocs&logoColor=white)](https://openreview.net/pdf?id=CwiMvz226D) [![AAAI](https://img.shields.io/badge/AAAI-2027-1f6feb?style=flat-square)](https://openreview.net/forum?id=CwiMvz226D) [![GitHub](https://img.shields.io/badge/GitHub-Code-1f883d?style=flat-square&logo=github&logoColor=white)](https://github.com/SIYIQ/HeteroST)<br>
 > <img src="assets/heterost.png" width="320">
 
 > **MIBF-Net: Multi-modal Information Balanced Fusion Network for Clinical Diagnosis via Patient Narratives and Lesion Image**<br>
