@@ -23,61 +23,53 @@ Bai Sun is an incoming Ph.D. student at <a href="https://www.westlake.edu.cn/">W
 
 <table width="100%">
 <tr>
-<td width="55%" valign="middle">
+<td width="52%" valign="middle">
 
-<b>Fractal-G: Topology-Aware Heterogeneous Graphs for Medical Image Segmentation</b><br>
+<p><b>Fractal-G: Topology-Aware Heterogeneous Graphs for Medical Image Segmentation</b><br>
 <a href="https://siyiq.github.io/"><b>Bai Sun</b></a>, Zixuan Tang<br>
-<i><a href="https://neurips.cc/virtual/2026/poster/151924">NeurIPS 2026</a></i><br><br>
-<a href="https://neurips.cc/virtual/2026/poster/151924"><img src="https://img.shields.io/badge/Paper-b31b1b?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
+<i><a href="https://neurips.cc/virtual/2026/poster/151924">NeurIPS 2026</a></i></p>
+
+<p><a href="https://neurips.cc/virtual/2026/poster/151924"><img src="https://img.shields.io/badge/Paper-b31b1b?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
 <a href="https://openreview.net/forum?id=WrIli56RIP"><img src="https://img.shields.io/badge/OpenReview-8e44ad?style=flat-square&logo=openreview&logoColor=white"></a>
-<a href="https://github.com/SIYIQ/Fractal-G"><img src="https://img.shields.io/badge/Code-1f883d?style=flat-square&logo=github&logoColor=white"></a>
+<a href="https://github.com/SIYIQ/Fractal-G"><img src="https://img.shields.io/badge/Code-1f883d?style=flat-square&logo=github&logoColor=white"></a></p>
 
 </td>
-<td width="45%"><img src="assets/fractal-g.png"></td>
+<td width="48%"><img src="assets/fractal-g.png"></td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="55%" valign="middle">
+<td width="52%" valign="middle">
 
-<b>Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology</b><br>
+<p><b>Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology</b><br>
 <a href="https://siyiq.github.io/"><b>Bai Sun</b></a>, Jingkun Yu, <a href="https://scholar.google.com/citations?hl=en&user=KqT-u6wAAAAJ">Haoyang Li</a><br>
-<i><a href="https://openreview.net/forum?id=CwiMvz226D">AAAI 2027</a></i><br><br>
-<a href="https://openreview.net/pdf?id=CwiMvz226D"><img src="https://img.shields.io/badge/Paper-b31b1b?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
+<i><a href="https://openreview.net/forum?id=CwiMvz226D">AAAI 2027</a></i></p>
+
+<p><a href="https://openreview.net/pdf?id=CwiMvz226D"><img src="https://img.shields.io/badge/Paper-b31b1b?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
 <a href="https://openreview.net/forum?id=CwiMvz226D"><img src="https://img.shields.io/badge/OpenReview-8e44ad?style=flat-square&logo=openreview&logoColor=white"></a>
-<a href="https://github.com/SIYIQ/HeteroST"><img src="https://img.shields.io/badge/Code-1f883d?style=flat-square&logo=github&logoColor=white"></a>
+<a href="https://github.com/SIYIQ/HeteroST"><img src="https://img.shields.io/badge/Code-1f883d?style=flat-square&logo=github&logoColor=white"></a></p>
 
 </td>
-<td width="45%"><img src="assets/heterost.png"></td>
+<td width="48%"><img src="assets/heterost.png"></td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="55%" valign="middle">
+<td width="52%" valign="middle">
 
-<b>MIBF-Net: Multi-modal Information Balanced Fusion Network for Clinical Diagnosis via Patient Narratives and Lesion Image</b><br>
+<p><b>MIBF-Net: Multi-modal Information Balanced Fusion Network for Clinical Diagnosis via Patient Narratives and Lesion Image</b><br>
 Zixuan Tang, <a href="https://siyiq.github.io/"><b>Bai Sun</b></a>, Shen Zhao, et al.<br>
-<i><a href="https://papers.miccai.org/miccai-2025/paper/5428_paper.pdf">MICCAI 2025</a></i><br><br>
-<a href="https://papers.miccai.org/miccai-2025/paper/5428_paper.pdf"><img src="https://img.shields.io/badge/Paper-b31b1b?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
-<a href="https://github.com/sysu19351118/MIBF-Net"><img src="https://img.shields.io/badge/Code-1f883d?style=flat-square&logo=github&logoColor=white"></a>
+<i><a href="https://papers.miccai.org/miccai-2025/paper/5428_paper.pdf">MICCAI 2025</a></i></p>
+
+<p><a href="https://papers.miccai.org/miccai-2025/paper/5428_paper.pdf"><img src="https://img.shields.io/badge/Paper-b31b1b?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
+<a href="https://github.com/sysu19351118/MIBF-Net"><img src="https://img.shields.io/badge/Code-1f883d?style=flat-square&logo=github&logoColor=white"></a></p>
 
 </td>
-<td width="45%"><img src="assets/mibf-net.png"></td>
+<td width="48%"><img src="assets/mibf-net.png"></td>
 </tr>
 </table>
-
-<details>
-  <summary><b>More Publications</b></summary>
-  <br>
-
-**MANGO: Flow Matching on the Multiplicative Geometry of Gene Expression for Spatial Transcriptomics Prediction from Histology**<br>
-<a href="https://siyiq.github.io/"><b>Bai Sun</b></a>, <a href="https://scholar.google.com/citations?hl=en&user=KqT-u6wAAAAJ">Haoyang Li</a>, et al.<br>
-_ICLR 2027 (under review)_<br>
-<a href="https://github.com/SIYIQ/MANGO"><img src="https://img.shields.io/badge/Code-1f883d?style=flat-square&logo=github&logoColor=white"></a>
-
-</details>
 
 <h3> Research Interests </h3>
 
