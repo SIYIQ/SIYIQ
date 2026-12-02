@@ -25,9 +25,11 @@ Bai Sun is an incoming Ph.D. student at <a href="https://www.westlake.edu.cn/">W
 <tr>
 <td width="52%" valign="middle">
 
-<p><b>Fractal-G: Topology-Aware Heterogeneous Graphs for Medical Image Segmentation</b><br>
-<a href="https://siyiq.github.io/"><b>Bai Sun</b></a>, Zixuan Tang<br>
-<i><a href="https://neurips.cc/virtual/2026/poster/151924">NeurIPS 2026</a></i></p>
+<p><b>Fractal-G: Topology-Aware Heterogeneous Graphs for Medical Image Segmentation</b></p>
+
+<p><a href="https://siyiq.github.io/"><b>Bai Sun</b></a>, Zixuan Tang</p>
+
+<p><i><a href="https://neurips.cc/virtual/2026/poster/151924">NeurIPS 2026</a></i></p>
 
 <p><a href="https://neurips.cc/virtual/2026/poster/151924"><img src="https://img.shields.io/badge/Paper-b31b1b?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
 <a href="https://openreview.net/forum?id=WrIli56RIP"><img src="https://img.shields.io/badge/OpenReview-8e44ad?style=flat-square&logo=openreview&logoColor=white"></a>
@@ -42,9 +44,11 @@ Bai Sun is an incoming Ph.D. student at <a href="https://www.westlake.edu.cn/">W
 <tr>
 <td width="52%" valign="middle">
 
-<p><b>Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology</b><br>
-<a href="https://siyiq.github.io/"><b>Bai Sun</b></a>, Jingkun Yu, <a href="https://scholar.google.com/citations?hl=en&user=KqT-u6wAAAAJ">Haoyang Li</a><br>
-<i><a href="https://openreview.net/forum?id=CwiMvz226D">AAAI 2027</a></i></p>
+<p><b>Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology</b></p>
+
+<p><a href="https://siyiq.github.io/"><b>Bai Sun</b></a>, Jingkun Yu, <a href="https://scholar.google.com/citations?hl=en&user=KqT-u6wAAAAJ">Haoyang Li</a></p>
+
+<p><i><a href="https://openreview.net/forum?id=CwiMvz226D">AAAI 2027</a></i></p>
 
 <p><a href="https://openreview.net/pdf?id=CwiMvz226D"><img src="https://img.shields.io/badge/Paper-b31b1b?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
 <a href="https://openreview.net/forum?id=CwiMvz226D"><img src="https://img.shields.io/badge/OpenReview-8e44ad?style=flat-square&logo=openreview&logoColor=white"></a>
@@ -59,9 +63,11 @@ Bai Sun is an incoming Ph.D. student at <a href="https://www.westlake.edu.cn/">W
 <tr>
 <td width="52%" valign="middle">
 
-<p><b>MIBF-Net: Multi-modal Information Balanced Fusion Network for Clinical Diagnosis via Patient Narratives and Lesion Image</b><br>
-Zixuan Tang, <a href="https://siyiq.github.io/"><b>Bai Sun</b></a>, Shen Zhao, et al.<br>
-<i><a href="https://papers.miccai.org/miccai-2025/paper/5428_paper.pdf">MICCAI 2025</a></i></p>
+<p><b>MIBF-Net: Multi-modal Information Balanced Fusion Network for Clinical Diagnosis via Patient Narratives and Lesion Image</b></p>
+
+<p>Zixuan Tang, <a href="https://siyiq.github.io/"><b>Bai Sun</b></a>, Shen Zhao, et al.</p>
+
+<p><i><a href="https://papers.miccai.org/miccai-2025/paper/5428_paper.pdf">MICCAI 2025</a></i></p>
 
 <p><a href="https://papers.miccai.org/miccai-2025/paper/5428_paper.pdf"><img src="https://img.shields.io/badge/Paper-b31b1b?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
 <a href="https://github.com/sysu19351118/MIBF-Net"><img src="https://img.shields.io/badge/Code-1f883d?style=flat-square&logo=github&logoColor=white"></a></p>
