@@ -63,12 +63,4 @@ Bai Sun is an incoming Ph.D. student at <a href="https://www.westlake.edu.cn/">W
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 ![ROS](https://img.shields.io/badge/ROS-22314e?style=flat-square&logo=ros&logoColor=white)
 
-<h3> GitHub Stats </h3>
-
-<div align="center">
-
-![Bai Sun's GitHub stats](https://github-readme-stats.vercel.app/api?username=SIYIQ&show_icons=true&hide_title=false&rank_icon=github&card_width=470)
-
-</div>
-
 <div align="center"><sub>Thanks for stopping by — <a href="https://siyiq.github.io/">siyiq.github.io</a></sub></div>
